@@ -94,8 +94,8 @@ const CourseLearning: React.FC = () => {
     setTestSubmitting(true);setMessage('');
     try{
       const result=test.chapter
-        ? await submitOfficeManagementChapterTest(courseId,courseName,test.chapter,Object.values(answers))
-        : await submitOfficeManagementFinalTest(courseId,courseName,Object.values(answers));
+        ? await submitOfficeManagementChapterTest(courseId,courseName,test.chapter,test.questions.map((_, index) => answers[index]))
+        : await submitOfficeManagementFinalTest(courseId,courseName,test.questions.map((_, index) => answers[index]));
       setMessage(result.message);
       if(result.passed){setTest(null);setAnswers({});await load();}
     }catch(e){setMessage(e instanceof Error?e.message:'Test submission failed.');}
