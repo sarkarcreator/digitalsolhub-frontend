@@ -20,7 +20,7 @@ const Home: React.FC = () => {
     "@type": "Organization",
     "name": "Digital Solutions Hub",
     "url": "https://digitalsolhub.com",
-    "logo": "https://digitalsolhub.com/logo.png",
+    "logo": "https://digitalsolhub.com/brand/Final%20Logo%20(1).png",
     "founder": {
       "@type": "Person",
       "name": "Sarkar Azeem"
@@ -107,7 +107,7 @@ const Home: React.FC = () => {
                { icon: ShoppingBag, title: "Marketplace", desc: "Buy & Sell freelance gigs and digital assets.", link: `/${lang}/marketplace`, color: "text-green-400", bg: "bg-green-900/20" },
                { icon: Search, title: "Job Portal", desc: "Find remote jobs and internships globally.", link: `/${lang}/jobs`, color: "text-pink-400", bg: "bg-pink-900/20" },
                { icon: Wrench, title: "AI Tools Suite", desc: "Automate your work with 50+ AI tools.", link: `/${lang}/tools`, color: "text-cyan-400", bg: "bg-cyan-900/20" },
-               { icon: Rocket, title: "Incubator", desc: "Launch your startup with investor funding.", link: `/${lang}/startup`, color: "text-gold-400", bg: "bg-yellow-900/20" },
+               { icon: Rocket, title: "Startup Consultation", desc: "Discuss your startup idea and explore digital growth support.", link: `/${lang}/contact`, color: "text-gold-400", bg: "bg-yellow-900/20" },
              ].map((item, i) => (
                 <Link key={i} to={item.link} className="relative group overflow-hidden bg-slate-900 p-8 rounded-3xl border border-white/5 hover:border-white/20 transition-all duration-300">
                    <div className={`absolute top-0 right-0 w-32 h-32 ${item.bg} rounded-full blur-[60px] opacity-0 group-hover:opacity-100 transition-opacity`}></div>
